@@ -1,6 +1,4 @@
-<p align="center"><a href="https://takegroup.pl"><img src="https://github.com/Take-Group/.github/raw/main/profile/assets/takegroup-logo.jpg" alt="Take Group logo" width="140" height="140"></a></p>
-
-<h1 align="center">Take Group</h1>
+# Take Group
 
 **Take Group builds AI tools and AI agents that scale the work of a small team.** We are a bootstrapped software company from Katowice, Poland. Every system we run has its own MCP server, so our AI agents write code, answer customers and look after more than 5,000 websites.
 
