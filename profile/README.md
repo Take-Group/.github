@@ -17,7 +17,7 @@ We build two products: **[Cotlet](https://cotlet.dev)**, a cloud browser for AI 
 claude mcp add --transport http cotlet https://cotlet.dev/mcp/v1
 ```
 
-[Website](https://cotlet.dev) · [How it works](https://cotlet.dev) · [Pricing](https://cotlet.dev)
+[Website](https://cotlet.dev) · [How it works](https://cotlet.dev/how-it-works) · [Docs](https://cotlet.dev/docs) · [Pricing](https://cotlet.dev/pricing) · [GitHub](https://github.com/cotletdev/cotlet)
 
 ## Open Revoke: open source SaaS onboarding and offboarding
 
