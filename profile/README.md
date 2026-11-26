@@ -1,4 +1,4 @@
-<p align="center"><a href="https://takegroup.pl"><img src="https://github.com/Take-Group/.github/raw/main/profile/assets/takegroup.png" alt="Take Group logo" width="96" height="96"></a></p>
+<p align="center"><a href="https://takegroup.pl"><img src="https://github.com/Take-Group/.github/raw/main/profile/assets/takegroup-logo.jpg" alt="Take Group logo" width="140" height="140"></a></p>
 
 <h1 align="center">Take Group</h1>
 
