@@ -1,10 +1,14 @@
-# Take Group
+<p align="center"><a href="https://takegroup.pl"><img src="https://github.com/Take-Group/.github/raw/main/profile/assets/takegroup.png" alt="Take Group logo" width="96" height="96"></a></p>
+
+<h1 align="center">Take Group</h1>
 
 **Take Group builds AI tools and AI agents that scale the work of a small team.** We are a bootstrapped software company from Katowice, Poland. Every system we run has its own MCP server, so our AI agents write code, answer customers and look after more than 5,000 websites.
 
 We build two products: **[Cotlet](https://cotlet.dev)**, a cloud browser for AI agents, and **[Open Revoke](https://openrevoke.com)**, open source SaaS onboarding and offboarding.
 
 ## Cotlet: let your AI agent use apps that have no API
+
+<a href="https://cotlet.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Take-Group/.github/raw/main/profile/assets/cotlet-dark.svg"><img src="https://github.com/Take-Group/.github/raw/main/profile/assets/cotlet-light.svg" alt="Cotlet logo" height="40"></picture></a>
 
 [Cotlet](https://cotlet.dev) lets ChatGPT, Claude, Claude Code, Codex, Cursor or any other AI agent work in web apps that have no API or MCP server. You sign in to your apps once in your own Chrome that runs in the cloud 24/7, and your agent does the work there. To the agent, Cotlet works like an MCP server. Cotlet does not save your passwords.
 
@@ -20,6 +24,8 @@ claude mcp add --transport http cotlet https://cotlet.dev/mcp/v1
 [Website](https://cotlet.dev) · [How it works](https://cotlet.dev/how-it-works) · [Docs](https://cotlet.dev/docs) · [Pricing](https://cotlet.dev/pricing) · [GitHub](https://github.com/cotletdev/cotlet)
 
 ## Open Revoke: open source SaaS onboarding and offboarding
+
+<a href="https://openrevoke.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Take-Group/.github/raw/main/profile/assets/openrevoke-dark.svg"><img src="https://github.com/Take-Group/.github/raw/main/profile/assets/openrevoke-light.svg" alt="Open Revoke logo" height="36"></picture></a>
 
 [Open Revoke](https://openrevoke.com) creates a new hire's SaaS accounts and removes every one of them when the person leaves, so nobody keeps access or a paid seat after they go. It also works in apps without an API or SCIM. It is open source and self-hosted: [Take-Group/openrevoke](https://github.com/Take-Group/openrevoke).
 
